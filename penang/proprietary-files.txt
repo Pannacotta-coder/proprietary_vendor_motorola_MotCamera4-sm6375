@@ -1,0 +1,4 @@
+# All blobs below are extracted from penang_g U1TPS34.29-83-7-3-10-1-7
+
+product/etc/permissions/com.motorola.camera3.penang.xml
+product/priv-app/MotCamera4/MotCamera4.apk:product/priv-app/MotCamera4-penang/MotCamera4-penang.apk

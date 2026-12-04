@@ -1,0 +1,4 @@
+# All blobs below are extracted from cypfq_g S2RYAS32.58-13-12-5-1-7
+
+product/etc/permissions/com.motorola.camera3.cypfq.xml
+product/priv-app/MotCamera4/MotCamera4.apk:product/priv-app/MotCamera4-cypfq/MotCamera4-cypfq.apk

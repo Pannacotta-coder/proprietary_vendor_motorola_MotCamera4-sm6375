@@ -1,0 +1,4 @@
+# All blobs below are extracted from rhodec_g T1SSS33.1-119-8-16
+
+product/etc/permissions/com.motorola.camera3.rhodec.xml
+product/priv-app/MotCamera4/MotCamera4.apk:product/priv-app/MotCamera4-rhodec/MotCamera4-rhodec.apk

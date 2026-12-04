@@ -1,0 +1,4 @@
+# All blobs below are extracted from malmo_g W1UOS36H.35-39-8
+
+product/etc/permissions/com.motorola.camera3.malmo.xml
+product/priv-app/MotCamera4/MotCamera4.apk:product/priv-app/MotCamera4-malmo/MotCamera4-malmo.apk

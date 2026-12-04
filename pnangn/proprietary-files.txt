@@ -1,0 +1,4 @@
+# All blobs below are extracted from pnangn_g U1TPNS34.26-78-3-25
+
+product/etc/permissions/com.motorola.camera3.pnangn.xml
+product/priv-app/MotCamera4/MotCamera4.apk:product/priv-app/MotCamera4-pnangn/MotCamera4-pnangn.apk

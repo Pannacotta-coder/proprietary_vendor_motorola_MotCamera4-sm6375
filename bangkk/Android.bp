@@ -1,0 +1,46 @@
+//
+// SPDX-FileCopyrightText: The Android Open Source Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app_import {
+	name: "MotCamera4-bangkk",
+	owner: "motorola",
+	apk: "proprietary/product/priv-app/MotCamera4-bangkk/MotCamera4-bangkk.apk",
+	preprocessed: true,
+	presigned: true,
+	dex_preopt: {
+		enabled: false,
+	},
+	privileged: true,
+	required: [
+		"com.motorola.camera3.bangkk",
+		"com.motorola.maya",
+		"com.motorola.camera3",
+		"com.motorola.motosignature",
+		"moto-settings",
+		"moto-core_services",
+		"androidx.window.extensions",
+		"androidx.window.sidecar",
+		"privapp-permissions-com.motorola.camera3",
+	],
+	product_specific: true,
+	overrides: [
+		"Aperture",
+		"Camera",
+		"Camera2",
+		"Snap",
+		"Snap2",
+		"SnapdragonCamera",
+		"SnapdragonCamera2",
+	],
+}
+
+prebuilt_etc {
+	name: "com.motorola.camera3.bangkk",
+	owner: "motorola",
+	sub_dir: "permissions",
+	src: "proprietary/product/etc/permissions/com.motorola.camera3.bangkk.xml",
+	filename_from_src: true,
+	product_specific: true,
+}

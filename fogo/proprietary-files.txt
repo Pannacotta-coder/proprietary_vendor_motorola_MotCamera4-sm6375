@@ -1,0 +1,4 @@
+# All blobs below are extracted from fogo_g V1UFN35H.193-20-12-2
+
+product/etc/permissions/com.motorola.camera3.fogo.xml
+product/priv-app/MotCamera4/MotCamera4.apk:product/priv-app/MotCamera4-fogo/MotCamera4-fogo.apk

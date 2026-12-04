@@ -1,0 +1,4 @@
+# All blobs below are extracted from bangkk_g V1TCS35H.88-16-9
+
+product/etc/permissions/com.motorola.camera3.bangkk.xml
+product/priv-app/MotCamera4/MotCamera4.apk:product/priv-app/MotCamera4-bangkk/MotCamera4-bangkk.apk
